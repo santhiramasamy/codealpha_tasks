@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <audio id="audioPlayer"></audio>
+
+      <!-- Header -->
+      <header class="header">
+        <h1>Music Player</h1>
+        <p>Your personal soundtrack experience</p>
+      </header>
+
+      <!-- Main Player Section -->
+      <div class="main-grid">
+        <!-- Player Card -->
+        <div class="player-card">
+          <!-- Current Song Info -->
+          <div class="song-info">
+            <img id="albumArt" src="" alt="Album artwork" class="album-art" />
+
+            <div class="song-details">
+              <h2 id="songTitle">No Song Selected</h2>
+              <p id="songArtist">Unknown Artist</p>
+              <p id="songAlbum">Unknown Album</p>
+
+              <!-- Song Stats -->
+              <div class="song-stats">
+                <span>♥ 1.2M</span>
+                <span>▶ 5.8M</span>
+                <span>⋯ 234K</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Progress Section -->
+          <div class="progress-section">
+            <div class="time-display">
+              <span id="currentTime">0:00</span>
+              <span id="totalTime">0:00</span>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+              <div class="progress-bar" id="progressBar">
+                <div class="progress-fill" id="progressFill">
+                  <div class="progress-handle"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Main Controls -->
+          <div class="main-controls">
+            <button class="control-btn" id="shuffleBtn">
+              <!-- <span class="shuffle-icon">🔀</span> -->
+              <span class="shuffle-icon">⇄</span>
+            </button>
+
+            <button class="control-btn" id="prevBtn">
+              <span class="prev-icon">⏮</span>
+            </button>
+
+            <button class="play-btn" id="playBtn">
+              <span class="play-icon" id="playIcon">▶</span>
+            </button>
+
+            <button class="control-btn" id="nextBtn">
+              <span class="next-icon">⏭</span>
+            </button>
+
+            <button class="control-btn" id="repeatBtn">
+              <!-- <span class="repeat-icon">🔁</span> -->
+              <span class="repeat-icon">↻</span>
+              <span class="repeat-indicator" id="repeatIndicator"></span>
+            </button>
+          </div>
+
+          <!-- Volume and Additional Controls -->
+          <div class="bottom-controls">
+            <div class="volume-controls">
+              <button class="control-btn" id="muteBtn">
+                <span class="volume-icon" id="volumeIcon">🔊</span>
+              </button>
+
+              <div class="volume-container">
+                <div class="volume-bar" id="volumeBar">
+                  <div class="volume-fill" id="volumeFill"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="additional-controls">
+              <button class="control-btn" id="playlistBtn">
+                <span class="list-icon">☰</span>
+              </button>
+
+              <button class="control-btn-1" id="favoriteBtn">
+                <span class="heart-icon">♥</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Playlist Sidebar -->
+        <div class="playlist-sidebar">
+          <div class="playlist-header">
+            <h3>Up Next</h3>
+            <button class="playlist-options">⋯</button>
+          </div>
+
+          <div class="playlist-container" id="playlistContainer">
+            <!-- Playlist items will be populated by JavaScript -->
+          </div>
+
+          <!-- Add to Playlist Button -->
+          <button class="add-songs-btn">
+            <span>+</span>
+            Add Songs
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Bottom Controls -->
+      <div class="mobile-controls" id="mobileControls">
+        <div class="mobile-song-info">
+          <img
+            id="mobileAlbumArt"
+            src=""
+            alt="Current song"
+            class="mobile-album-art"
+          />
+          <div class="mobile-song-details">
+            <p id="mobileSongTitle">No Song</p>
+            <p id="mobileSongArtist">Unknown</p>
+          </div>
+        </div>
+
+        <div class="mobile-player-controls">
+          <button class="mobile-control-btn" id="mobilePrevBtn">
+            <span>⏮</span>
+          </button>
+
+          <button class="mobile-play-btn" id="mobilePlayBtn">
+            <span id="mobilePlayIcon">▶</span>
+          </button>
+
+          <button class="mobile-control-btn" id="mobileNextBtn">
+            <span>⏭</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
