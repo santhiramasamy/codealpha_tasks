@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Your Name - Portfolio</title>
+    <title>Santhi - Portfolio</title>
     <meta
       name="description"
       content="Personal portfolio showcasing web development skills and projects"
@@ -33,9 +33,6 @@
           </li>
           <li class="nav-item">
             <a href="#projects" class="nav-link">Projects</a>
-          </li>
-          <li class="nav-item">
-            <a href="#resume" class="nav-link">Resume</a>
           </li>
           <li class="nav-item">
             <a href="#contact" class="nav-link">Contact</a>
@@ -77,6 +74,14 @@
                 src="assets/profile-icon.svg"
                 alt="Profile"
                 class="profile-img"
+                id="profilePreview"
+              />
+              <!-- hidden file input -->
+              <input
+                type="file"
+                accept="image/*"
+                id="hiddenUploader"
+                style="display: none"
               />
             </div>
           </div>
@@ -94,35 +99,51 @@
         <div class="about-content">
           <div class="about-text">
             <p>
-              I'm a passionate full-stack developer with experience in building
-              web applications using modern technologies. I enjoy creating
-              solutions that are both functional and aesthetically pleasing.
+              I'm a passionate frontend developer with experience in building
+              responsive and interactive web applications using modern
+              technologies. I enjoy crafting intuitive, visually appealing
+              interfaces that deliver seamless user experiences.
             </p>
             <p>
-              My journey in web development started with a curiosity about how
-              websites work, and has evolved into a career focused on creating
-              meaningful digital experiences. I'm constantly learning and
-              adapting to new technologies to stay current in this ever-evolving
-              field.
+              I worked as a frontend developer, focusing on building responsive
+              and interactive user interfaces. During this time, I gained
+              hands-on experience with React, using tools like Material-UI for
+              sleek UI design and Axios for seamless API integration.
             </p>
             <p>
-              When I'm not coding, you can find me exploring new technologies,
-              contributing to open-source projects, or enjoying outdoor
-              activities.
+              My journey in web development began with a curiosity about how
+              websites work, which grew into a passion for crafting meaningful
+              digital experiences. I’m constantly learning and exploring new
+              technologies to deliver modern, user-friendly, and impactful
+              solutions.
             </p>
+            <div class="resume-download">
+              <a
+                href="https://drive.google.com/uc?export=download&id=14pPjWUJSMu-Z3ayNvPy0u8p4Wb_rFqTO"
+                class="btn btn-primary resume-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src="assets/download-icon.svg" alt="Download" />
+                Download Resume
+              </a>
+            </div>
           </div>
           <div class="about-stats">
             <div class="stat">
-              <h3>50+</h3>
-              <p>Projects Completed</p>
+              <h3>10+</h3>
+              <p>Personal Projects</p>
             </div>
             <div class="stat">
-              <h3>3+</h3>
-              <p>Years Experience</p>
+              <h3 class="stat-head">Frontend Developer</h3>
+              <p>Intern + FullTime</p>
             </div>
             <div class="stat">
-              <h3>25+</h3>
-              <p>Happy Clients</p>
+              <h3 class="stat-head">Web Development</h3>
+              <p>
+                Creating responsive websites and web applications with modern
+                frameworks
+              </p>
             </div>
           </div>
         </div>
@@ -149,7 +170,7 @@
               <div class="skill-item">
                 <span class="skill-name">CSS3</span>
                 <div class="skill-bar">
-                  <div class="skill-progress" data-width="85%"></div>
+                  <div class="skill-progress" data-width="90%"></div>
                 </div>
               </div>
               <div class="skill-item">
@@ -161,36 +182,79 @@
               <div class="skill-item">
                 <span class="skill-name">React</span>
                 <div class="skill-bar">
-                  <div class="skill-progress" data-width="75%"></div>
+                  <div class="skill-progress" data-width="80%"></div>
                 </div>
               </div>
-            </div>
-          </div>
-          <div class="skill-category">
-            <h3>Backend</h3>
-            <div class="skill-items">
               <div class="skill-item">
-                <span class="skill-name">Node.js</span>
+                <span class="skill-name">Material UI</span>
                 <div class="skill-bar">
                   <div class="skill-progress" data-width="80%"></div>
                 </div>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Python</span>
+                <span class="skill-name">Axios</span>
                 <div class="skill-bar">
                   <div class="skill-progress" data-width="75%"></div>
                 </div>
               </div>
               <div class="skill-item">
-                <span class="skill-name">MongoDB</span>
+                <span class="skill-name">Angular</span>
                 <div class="skill-bar">
                   <div class="skill-progress" data-width="70%"></div>
                 </div>
               </div>
               <div class="skill-item">
-                <span class="skill-name">PostgreSQL</span>
+                <span class="skill-name">Bootstrap</span>
                 <div class="skill-bar">
-                  <div class="skill-progress" data-width="65%"></div>
+                  <div class="skill-progress" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Tailwind CSS</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="60%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Programming Languages</h3>
+            <div class="skill-items">
+              <div class="skill-item">
+                <span class="skill-name">C</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">C++</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Java</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="70%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <h3 class="other-tech">Other Technologies</h3>
+                <div class="skill-items">
+                  <div class="skill-item">
+                    <span class="skill-name">BlockChain</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-width="60%"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="skill-items">
+                  <div class="skill-item">
+                    <span class="skill-name">Solidity</span>
+                    <div class="skill-bar">
+                      <div class="skill-progress" data-width="60%"></div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -201,7 +265,13 @@
               <div class="skill-item">
                 <span class="skill-name">Git</span>
                 <div class="skill-bar">
-                  <div class="skill-progress" data-width="85%"></div>
+                  <div class="skill-progress" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">GitHub</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="80%"></div>
                 </div>
               </div>
               <div class="skill-item">
@@ -211,15 +281,33 @@
                 </div>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Figma</span>
+                <span class="skill-name">Chrome DevTools</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Postman</span>
                 <div class="skill-bar">
                   <div class="skill-progress" data-width="70%"></div>
                 </div>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Docker</span>
+                <span class="skill-name">Figma</span>
                 <div class="skill-bar">
                   <div class="skill-progress" data-width="60%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Canva</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="65%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">npm</span>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="70%"></div>
                 </div>
               </div>
             </div>
@@ -239,46 +327,433 @@
           <div class="project-card">
             <div class="project-image">
               <div class="project-placeholder">
-                <svg
+                <img
+                  src="assets/Blackjack.JPG"
+                  alt="Project Screenshot"
                   width="100%"
-                  height="200"
-                  viewBox="0 0 400 200"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <rect width="400" height="200" fill="#f0f0f0" />
-                  <text
-                    x="200"
-                    y="100"
-                    text-anchor="middle"
-                    fill="#999"
-                    font-family="Arial"
-                    font-size="14"
-                  >
-                    Project Screenshot
-                  </text>
-                </svg>
+                  height="auto"
+                  display="block"
+                />
               </div>
             </div>
             <div class="project-content">
-              <h3 class="project-title">E-Commerce Platform</h3>
+              <h3 class="project-title">Blackjack Game</h3>
               <p class="project-description">
-                A full-stack e-commerce solution built with React and Node.js,
-                featuring user authentication, payment processing, and admin
-                dashboard.
+                Created Blackjack Game. Each player is dealt two cards. If your
+                hand goes over 21, you lose immediately. If your first two cards
+                total exactly 21, then it’s a Blackjack.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/Blackjack-Game.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Music Player.JPG"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Music Player</h3>
+              <p class="project-description">
+                The Music Player consists of songs with title, artist, duration.
+                Contains audio control features such as play, pause, next,
+                previous. Includes a progress bar and volume control. Playlist
+                is available and the music player has autoplay features.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/codealpha_tasks.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Image Gallery.JPG"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Image Gallery</h3>
+              <p class="project-description">
+                This Image Gallery cotains different types of images. The
+                images are of different categories and we can filter each image
+                accordig to the category specified. Hover effects and smooth
+                transitions enhance the UI experience. We have added navigation
+                feature in previous/next buttons and lightbox view. Lightbox
+                view is an impressive feature that enables viewing images one at
+                a time, with navigation controls such as left/right arrows and a
+                close button for a better user experience.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/codealpha_tasks.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Calculator.JPG"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Calculator</h3>
+              <p class="project-description">
+                Built a calculator that performs fundamental operations such as
+                Addition, Subtraction, Multiplication, Division. UI is designed
+                with buttons and display screens. Keyboard feature is also
+                enabled. We can use keys to perform calculations same as
+                performing button click.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/codealpha_tasks.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Cookie.jpeg"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Cookie Consent</h3>
+              <p class="project-description">
+                The web page showcases a cookie display feature that is
+                activated upon loading. Users are prompted to provide
+                information to the displayed cookie, but the information is not
+                stored. This interactive functionality allows users to engage
+                with the cookie and provide personalized input, enhancing the
+                interactive experience of the web page. The focus is on
+                immediate user interaction rather than persistent storage of the
+                provided information.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/Cookie-Consent.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Rock-Paper-Scissors.JPG"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Rock-Paper-Scissors</h3>
+              <p class="project-description">
+                Developed a Rock Paper Scissors game. Implemented game logic to
+                compare user and computer choices and determine the winner.
+                Designed a simple and responsive UI to enhance user interaction.
+                Added score tracking, reset functionality, and auto-play. Worked
+                on DOM manipulation, event handling, and game logic with
+                JavaScript.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/Rock-Paper-Scissors.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Passenger Counter.jpeg"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Passenger Counter App</h3>
+              <p class="project-description">
+                I developed a web page that features a passenger count
+                application. The application allows users to increment the count
+                of passengers and saves the updated count. Additionally, the
+                application maintains a record of previous passenger entries
+                along with the current entry. This project was built using a
+                combination of HTML, CSS, and JavaScript, enabling me to create
+                a user-friendly interface, handle data manipulation, and store
+                passenger records effectively.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/Passenger-Counter-App.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Blog Post.JPG"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Blog Post</h3>
+              <p class="project-description">
+                A blog post layout styled using Bootstrap. It consists of
+                different blog layouts with title, Date, content. It also
+                contains a contact form.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/Blog-Post.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Task Manager App.jpeg"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Task Manager App</h3>
+              <p class="project-description">
+                Task Manager App layout styled using Bootstrap. The layout
+                consists of Task lists, status, actions, menus and pagination.
+              </p>
+              <div class="project-technologies">
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link">
+                  <img src="assets/external-link-icon.svg" alt="Live Demo" />
+                  Live Demo
+                </a>
+                <a
+                  href="https://github.com/santhiramasamy/Task-Manager.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="assets/github-icon.svg" alt="GitHub" />
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <img
+                  src="assets/Task Manager Application.JPG"
+                  alt="Project Screenshot"
+                  width="100%"
+                  height="auto"
+                  display="block"
+                />
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Task Manager Application</h3>
+              <p class="project-description">
+                Developed a user-friendly Task Manager web application using
+                React.js, enabling users to efficiently manage their to-do
+                tasks. Implemented core features like adding, displaying, and
+                removing tasks in real-time using React’s state management
+                (useState)
               </p>
               <div class="project-technologies">
                 <span class="tech-tag">React</span>
-                <span class="tech-tag">Node.js</span>
-                <span class="tech-tag">MongoDB</span>
-                <span class="tech-tag">Stripe</span>
+                <span class="tech-tag">React Hooks</span>
               </div>
               <div class="project-links">
                 <a href="#" class="project-link">
                   <img src="assets/external-link-icon.svg" alt="Live Demo" />
                   Live Demo
                 </a>
-                <a href="#" class="project-link">
+                <a
+                  href="https://github.com/santhiramasamy/Task-Manager-Application---React-.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <img src="assets/github-icon.svg" alt="GitHub" />
                   GitHub
                 </a>
@@ -289,46 +764,38 @@
           <div class="project-card">
             <div class="project-image">
               <div class="project-placeholder">
-                <svg
+                <img
+                  src="assets/ProductList.jpeg"
+                  alt="Project Screenshot"
                   width="100%"
-                  height="200"
-                  viewBox="0 0 400 200"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <rect width="400" height="200" fill="#f0f0f0" />
-                  <text
-                    x="200"
-                    y="100"
-                    text-anchor="middle"
-                    fill="#999"
-                    font-family="Arial"
-                    font-size="14"
-                  >
-                    Project Screenshot
-                  </text>
-                </svg>
+                  height="auto"
+                  display="block"
+                />
               </div>
             </div>
             <div class="project-content">
-              <h3 class="project-title">Task Management App</h3>
+              <h3 class="project-title">ProductList Application</h3>
               <p class="project-description">
-                A collaborative task management application with real-time
-                updates, drag-and-drop functionality, and team collaboration
-                features.
+                Developed product listing page using React. Fetched product data
+                from an external API using Axios. Implemented CRUD operations:
+                Add to cart, edit, and delete products.
               </p>
               <div class="project-technologies">
-                <span class="tech-tag">Vue.js</span>
-                <span class="tech-tag">Express</span>
-                <span class="tech-tag">Socket.io</span>
-                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">React Hooks</span>
+                <span class="tech-tag">Axios</span>
               </div>
               <div class="project-links">
                 <a href="#" class="project-link">
                   <img src="assets/external-link-icon.svg" alt="Live Demo" />
                   Live Demo
                 </a>
-                <a href="#" class="project-link">
+                <a
+                  href="https://github.com/santhiramasamy/ProductList.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <img src="assets/github-icon.svg" alt="GitHub" />
                   GitHub
                 </a>
@@ -339,45 +806,36 @@
           <div class="project-card">
             <div class="project-image">
               <div class="project-placeholder">
-                <svg
+                <img
+                  src="assets/CRUD.JPG"
+                  alt="Project Screenshot"
                   width="100%"
-                  height="200"
-                  viewBox="0 0 400 200"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <rect width="400" height="200" fill="#f0f0f0" />
-                  <text
-                    x="200"
-                    y="100"
-                    text-anchor="middle"
-                    fill="#999"
-                    font-family="Arial"
-                    font-size="14"
-                  >
-                    Project Screenshot
-                  </text>
-                </svg>
+                  height="auto"
+                  display="block"
+                />
               </div>
             </div>
             <div class="project-content">
-              <h3 class="project-title">Weather Dashboard</h3>
+              <h3 class="project-title">Crud Application</h3>
               <p class="project-description">
-                A responsive weather dashboard with location-based forecasts,
-                interactive maps, and detailed weather analytics.
+                Built a web application using Angular that performs full CRUD
+                (Create, Read, Update, Delete) operations. Used JSON Server to
+                store and manage data.
               </p>
               <div class="project-technologies">
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Chart.js</span>
-                <span class="tech-tag">OpenWeather API</span>
-                <span class="tech-tag">CSS Grid</span>
+                <span class="tech-tag">Angular</span>
               </div>
               <div class="project-links">
                 <a href="#" class="project-link">
                   <img src="assets/external-link-icon.svg" alt="Live Demo" />
                   Live Demo
                 </a>
-                <a href="#" class="project-link">
+                <a
+                  href="https://github.com/santhiramasamy/CRUD-Operations.git"
+                  class="project-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <img src="assets/github-icon.svg" alt="GitHub" />
                   GitHub
                 </a>
@@ -389,7 +847,7 @@
     </section>
 
     <!-- Resume Section -->
-    <section id="resume" class="resume">
+    <!-- <section id="resume" class="resume">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Resume</h2>
@@ -469,15 +927,9 @@
               </div>
             </div>
           </div>
-          <div class="resume-download">
-            <a href="#" class="btn btn-primary resume-btn">
-              <img src="assets/download-icon.svg" alt="Download" />
-              Download Resume
-            </a>
-          </div>
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- Contact Section -->
     <section id="contact" class="contact">
@@ -492,26 +944,38 @@
               <img src="assets/email-icon.svg" alt="Email" />
               <div>
                 <h4>Email</h4>
-                <p>your.email@example.com</p>
+                <p>shanthi.rk1008@gmail.com</p>
               </div>
             </div>
             <div class="contact-item">
               <img src="assets/phone-icon.svg" alt="Phone" />
               <div>
                 <h4>Phone</h4>
-                <p>+1 (555) 123-4567</p>
+                <p>+91 7550158080</p>
               </div>
             </div>
             <div class="social-links">
-              <a href="#" class="social-link">
+              <a
+                href="https://github.com/santhiramasamy"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
                 <img src="assets/github-icon.svg" alt="GitHub" />
               </a>
-              <a href="#" class="social-link">
+              <a
+                href="https://www.linkedin.com/in/shanthi-ramasamy-946991233/"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
                 <img src="assets/linkedin-icon.svg" alt="LinkedIn" />
               </a>
             </div>
           </div>
-          <form class="contact-form" id="contact-form">
+          <form class="contact-form" id="contact-form" novalidate>
             <div class="form-group">
               <input
                 type="text"
@@ -519,6 +983,7 @@
                 name="name"
                 placeholder="Your Name"
                 required
+                autocomplete="name"
               />
             </div>
             <div class="form-group">
@@ -528,6 +993,7 @@
                 name="email"
                 placeholder="Your Email"
                 required
+                autocomplete="email"
               />
             </div>
             <div class="form-group">
@@ -537,6 +1003,7 @@
                 name="subject"
                 placeholder="Subject"
                 required
+                autocomplete="off"
               />
             </div>
             <div class="form-group">
@@ -548,8 +1015,16 @@
                 required
               ></textarea>
             </div>
-            <button type="submit" class="btn btn-primary">Send Message</button>
+            <button
+              type="submit"
+              id="submitBtn"
+              class="btn btn-primary"
+              disabled
+            >
+              Send Message
+            </button>
           </form>
+          <div id="toast" class="toast" aria-live="polite" role="status"></div>
         </div>
       </div>
     </section>
@@ -557,10 +1032,7 @@
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
-        <div class="footer-content">
-          <p>&copy; 2024 Your Name. All rights reserved.</p>
-          <p>Built with ❤️ using HTML, CSS, and JavaScript</p>
-        </div>
+        <div class="footer-content"></div>
       </div>
     </footer>
 
